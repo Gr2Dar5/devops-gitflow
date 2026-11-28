@@ -7,6 +7,6 @@ describe('App tests', () => {
   }); 
   test('GET / returns "Hello CI"', async () => { 
     const res = await request(app).get('/'); 
-    expect(res.text).toBe('WRONG'); 
+    expect(res.text).toBe('Hello CI'); 
   }); 
 }); 

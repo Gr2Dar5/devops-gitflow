@@ -7,8 +7,8 @@ describe('App tests', () => {
     expect(res.statusCode).toBe(200);
   });
 
-  test('GET / returns "WRONG"', async () => {
+  test('GET / returns "Hello CI"', async () => {
     const res = await request(app).get('/');
-    expect(res.text).toBe('Hello CI');
+    expect(res.text).toBe('WRONG');
   });
 });
